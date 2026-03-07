@@ -9,6 +9,7 @@ map("i", "jk", "<ESC>")
 
 local opts = { noremap = true, silent = true }
 map('n', '<C-t>', ':CargoCheck<CR>', opts)
+map('n', '<C-b>', ':CargoBuild<CR>', opts)
 
 
 -- map({ "n", "i", "v" }, "<C-s>", "<cmd> w <cr>")
