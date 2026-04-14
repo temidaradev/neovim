@@ -16,7 +16,15 @@ return {
     require "configs.lspconfig"
     end,
   },
-
+  {
+    "greggh/claude-code.nvim",
+    dependencies = {
+      "nvim-lua/plenary.nvim", -- Required for git operations
+    },
+    config = function()
+      require("claude-code").setup()
+    end
+  },
   {
     "ray-x/go.nvim",
     dependencies = {  -- optional packages
