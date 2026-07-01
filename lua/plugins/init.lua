@@ -159,6 +159,22 @@ return {
   },
 
   {
+    'leoluz/nvim-dap-go',
+    dependencies = { "mfussenegger/nvim-dap" },
+    ft = { "go", "gomod" },
+    config = function()
+    require("dap-go").setup()
+    end,
+  },
+
+  {
+    'mrcjkb/haskell-tools.nvim',
+    version = '^6',
+    lazy = false,
+    ft = { "haskell", "lhaskell", "cabal", "cabalproject" },
+  },
+
+  {
     'saecki/crates.nvim',
     ft = {"toml"},
     config = function()

@@ -31,3 +31,7 @@ map("n", "<Leader>dr", "<cmd>lua require'dap'.run_last()<CR>", { desc = "Debugge
 -- rustaceanvim
 map("n", "<Leader>dt", "<cmd>lua vim.cmd('RustLsp testables')<CR>", { desc = "Debugger testables" })
 
+-- nvim-dap-go
+map("n", "<Leader>dgt", "<cmd>lua require('dap-go').debug_test()<CR>", { desc = "Debugger Go test" })
+map("n", "<Leader>dgl", "<cmd>lua require('dap-go').debug_last_test()<CR>", { desc = "Debugger Go last test" })
+

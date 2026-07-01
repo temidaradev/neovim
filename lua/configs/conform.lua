@@ -1,6 +1,9 @@
 local options = {
   formatters_by_ft = {
     lua = { "stylua" },
+    haskell = { "fourmolu" },
+    rust = { "rustfmt" },
+    go = { "goimports", "gofumpt" },
     -- css = { "prettier" },
     -- html = { "prettier" },
   },
